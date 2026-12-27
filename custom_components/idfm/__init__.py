@@ -11,8 +11,8 @@ from homeassistant.core_config import Config, HomeAssistant
 from homeassistant.exceptions import ConfigEntryNotReady
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
-from idfm_api import IDFMApi
-from idfm_api.models import TransportType
+from .idfm_api import IDFMApi
+from .idfm_api.models import TransportType
 
 from .const import (
     CONF_DESTINATION,

@@ -1,5 +1,7 @@
 # Ile de france mobilités integration for Home Assistant
 
+> **Fork (altzone/idfm).** Since December 2026 the PRIM API returns timestamps with a UTC offset (`2026-12-27T18:55:27.646+01:00`) instead of `Z`, which makes the original integration fail with "Unknown error occurred" during setup and stops the sensors from updating ([droso-hass/idfm#50](https://github.com/droso-hass/idfm/issues/50)). This fork bundles a fixed copy of the `idfm-api` library ([altzone/idfm-api](https://github.com/altzone/idfm-api)) so it works without waiting for a new release. Install it by adding `https://github.com/altzone/idfm` as a custom repository (category: integration), after removing the original one.
+
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
 
 Allows to retreive next schedules for a stations on a specific line and traffic informations for a line. Metro, RER, Transilien, Tram and BUS are supported.
